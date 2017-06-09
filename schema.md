@@ -94,6 +94,7 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go cra
 ## flights
 
 * `id`
+* `airline_id`
 * `flight_number`
 * `route_code` (multi-leg flights)
 * `route_leg` (multi-leg flights)
