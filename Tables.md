@@ -8,6 +8,7 @@ Overall schema. ideal state, I guess. Probably will change.
 * name
 * registration
 * aircraft_class_id
+* cargo_capacity
 * fuel_capacity
 
 ## aircraft_class
@@ -23,8 +24,10 @@ preload - (H - heavy, M - medium, S - Small)
 * id
 * aircraft_id
 * fare_id
-* cost (optional, pull from `fares` table otherwise)
+* cost 
 * capacity
+
+`cost` is optional, pull from parent `fare` record if not specified. allows for aircraft to share fare classes, but charge. for instance, a charter flight and pax flight might share the first class `F` code, but the charter aircraft charges higher per-head
 
 ## airports
 
@@ -65,10 +68,8 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo
 * arrival_airport_id
 * departure_time
 * arrival_time
-* bag_count_max
-* pax_count_max
-* revenue
 * service_type (P: pax, C: cargo, H: Charter)
+* crew_cost_additional ($ per-flight for cost of crew added to pilot cost)
 
 
 
