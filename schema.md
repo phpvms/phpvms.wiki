@@ -5,6 +5,7 @@
 
 ### field info
 
+* `active` - boolean field for whether a record is active or not
 * `price` - unit for profit. `SUM(price)` == revenue.
 * `cost` - this is an expense, outgoing cost (`SUM(price) - SUM(cost)` == profit)
 * `capacity` - the maximum amount allowed
@@ -36,6 +37,7 @@
 * `cargo_capacity`
 * `fuel_capacity`
 * `notes`
+* `active`
 
 ## aircraft_class
 
@@ -66,6 +68,7 @@ preload - (H - heavy, M - medium, S - Small, C - Cargo, H - Charter)
 * `lat`
 * `lng`
 * `fuel_cost`
+* `active`
 
 ## airport_gate
 
@@ -77,6 +80,7 @@ preload - (H - heavy, M - medium, S - Small, C - Cargo, H - Charter)
 * `count`  (the number of gates in this zone)
 * `cost`
 * `notes`
+* `active`
 
 aircraft of type heavy (`aircraft_class_id`) at `airport_id` has 10 gates (`count`) in zone A, terminal 1, which cost X per gate (do we really care about the number of gates? keep it for potential scheduling purposes later)
 
@@ -88,6 +92,7 @@ aircraft of type heavy (`aircraft_class_id`) at `airport_id` has 10 gates (`coun
 * `price` (selling price, can override)
 * `cost`  (what this seat costs the airline per-flight, can override per `flight_fare`). default to 0
 * `notes`
+* `active`
 
 add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go crazy to assign codes, eg `YLNR` `Y` for economy, `L` for long-haul, `NR` for non-refundable. You can charge separately for these per-flight and it'll be integrated into the financials)
 
@@ -105,6 +110,7 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go cra
 * `arr_time`
 * `crew_cost_additional` (static $ per-flight for cost of crew added to pilot cost)
 * `notes`
+* `active`
 
 (previously called `schedules` in 2.x)
 
