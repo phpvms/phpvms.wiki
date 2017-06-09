@@ -40,6 +40,18 @@
 
 preload - (H - heavy, M - medium, S - Small, C - Cargo, H - Charter)
 
+## aircraft_fare
+
+* `id`
+* `aircraft_id`
+* `fare_id`
+* `price`
+* `cost` (default to 0)
+* `capacity`
+* `notes`
+
+`price` is optional, pull from parent `fare` record if not specified. allows for aircraft to share fare classes, but charge. for instance, a charter flight and pax flight might share the first class `F` code, but the charter aircraft charges higher per-head
+
 ## airports
 
 * `id`
@@ -95,18 +107,6 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go cra
 * `flight_id`
 * `aircraft_id`
 
-## flight_fares
-
-* `id`
-* `flight_id`
-* `fare_id`
-* `price`
-* `cost` (default to 0)
-* `capacity`
-* `notes`
-
-`price` is optional, pull from parent `fare` record if not specified. allows for aircraft to share fare classes, but charge. for instance, a charter flight and pax flight might share the first class `F` code, but the charter aircraft charges higher per-head
-
 ## pirep
 
 * `id`
@@ -122,11 +122,11 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go cra
 * `crew_on_dt` (?)
 * `crew_off_dt` (?)
 
-## pirep_flight_fares
+## pirep_aircraft_fares
 
 * `id`
 * `pirep_id`
-* `flight_fare_id`
+* `aircraft_fare_id`
 * `count` (number of pax within this code)
 
 Each PIREP also has an entry per fare-class, with the actual number of pax who flew. Then we can compare the `count` to `capacity`, and calculate the total revenue cost
