@@ -1,19 +1,19 @@
 # tables
 
-general table info
+Overall schema. ideal state, I guess. Probably will change.
 
 ## aircraft
 
 * id
 * name
 * registration
+* fuel_capacity
 
 ## aircraft_cabin
 
 * id
 * aircraft_id
-* name
-* cost
+* cabin_id
 
 ## airports
 
@@ -22,14 +22,32 @@ general table info
 * name
 * lat
 * lng
+* fuel_cost
+
+## cabin
+
+* id
+* name
+* cost
+* max_count
+* fare_class
+  * Y - economy 
+  * J - business
+  * F - first
 
 ## flight
 
 * id
+* flight_number
 * aircraft_id
 * departure_airport_id
 * arrival_airport_id
 * departure_time
 * arrival_time
-* pax_count
-* revenue_score
+* bag_count_max
+* pax_count_max
+* revenue
+
+
+
+
