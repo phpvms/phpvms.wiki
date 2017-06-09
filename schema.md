@@ -18,6 +18,9 @@ Overall schema. ideal state, I guess. Probably will change.
 * `dpt` - shorthand for departure
 * `arr` - shorthand for arrival
 
+***
+
+
 ## aircraft
 
 * `id`
@@ -130,3 +133,4 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go cra
 * `count` (number of pax within this code)
 
 Each PIREP also has an entry per fare-class, with the actual number of pax who flew. Then we can compare the `count` to `capacity`, and calculate the total revenue cost
+
