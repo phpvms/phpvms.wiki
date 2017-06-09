@@ -4,10 +4,19 @@ Overall schema. ideal state, I guess. Probably will change.
 
 ## general definitions and rules:
 
+* ALL times in database are stored in UTC
+* durations are stored in seconds. conversions can happen in code
+
+### field info
+
 * `price` - unit for profit. `SUM(price)` == revenue.
 * `cost` - this is an expense, outgoing cost (`SUM(price) - SUM(cost)` == profit)
 * `capacity` - the maximum amount allowed
 * `count` - the actual amount
+* `_dt` - field is `datetime` type
+* `dest` - shorthand for destination
+* `dpt` - shorthand for departure
+* `arr` - shorthand for arrival
 
 ## aircraft
 
@@ -68,11 +77,13 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go cra
 
 * `id`
 * `flight_number`
-* `departure_airport_id`
-* `arrival_airport_id`
+* `route_code` (multi-leg flights)
+* `route_leg` (multi-leg flights)
+* `dpt_airport_id`
+* `arr_airport_id`
 * `boarding_time` (optional)
-* `departure_time`
-* `arrival_time`
+* `dpt_time`
+* `arr_time`
 * `crew_cost_additional` (static $ per-flight for cost of crew added to pilot cost)
 * `notes`
 
@@ -102,12 +113,20 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go cra
 * `user_id`
 * `flight_id`
 * `aircraft_id` (actual used... UI should flag if the `fare.class` differs!!)
+* `flight_time` (duration, seconds)
+* `dpt_dt`
+* `dpt_gate`
+* `arr_dt`
+* `arr_gate`
+* `boarding_dt` (?)
+* `crew_on_dt` (?)
+* `crew_off_dt` (?)
 
 ## pirep_flight_fares
 
 * `id`
 * `pirep_id`
 * `flight_fare_id`
-* `count`
+* `count` (number of pax within this code)
 
 Each PIREP also has an entry per fare-class, with the actual number of pax who flew. Then we can compare the `count` to `capacity`, and calculate the total revenue cost
