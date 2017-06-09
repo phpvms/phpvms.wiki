@@ -1,7 +1,3 @@
-# tables
-
-Overall schema. ideal state, I guess. Probably will change.
-
 ## general definitions and rules:
 
 * ALL times in database are stored in UTC
@@ -20,6 +16,7 @@ Overall schema. ideal state, I guess. Probably will change.
 
 ***
 
+# schema
 
 ## aircraft
 
