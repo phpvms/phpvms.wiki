@@ -11,100 +11,103 @@ Overall schema. ideal state, I guess. Probably will change.
 
 ## aircraft
 
-* id
-* aircraft_class_id
-* name
-* icao
-* registration
-* tail_number
-* cargo_capacity
-* fuel_capacity
-* notes
+* `id`
+* `aircraft_class_id`
+* `name`
+* `icao`
+* `airport_id` (current location)
+* `registration`
+* `tail_number`
+* `cargo_capacity`
+* `fuel_capacity`
+* `notes`
 
 ## aircraft_class
 
-* id
-* class (1 letter)
-* name
-* notes
+* `id`
+* `class` (1 letter)
+* `name`
+* `notes`
 
 preload - (H - heavy, M - medium, S - Small, C - Cargo, H - Charter)
 
 ## airports
 
-* id
-* icao
-* name
-* lat
-* lng
-* fuel_cost
+* `id`
+* `icao`
+* `name`
+* `lat`
+* `lng`
+* `fuel_cost`
 
 ## airport_gate
 
-* id
-* airport_id
-* aircraft_class_id
-* terminal
-* gate_zone (e.g: C)
-* count  (the number of gates in this zone)
-* cost
-* notes
+* `id`
+* `airport_id`
+* `aircraft_class_id`
+* `terminal`
+* `gate_zone` (e.g: C)
+* `count`  (the number of gates in this zone)
+* `cost`
+* `notes`
 
 aircraft of type heavy (`aircraft_class_id`) at `airport_id` has 10 gates (`count`) in zone A, terminal 1, which cost X per gate (do we really care about the number of gates? keep it for potential scheduling purposes later)
 
 ## fares
 
-* id
-* code
-* name
-* price (selling price, can override)
-* cost  (what this seat costs the airline per-flight, can override per `flight_fare`). default to 0
-* notes
+* `id`
+* `code`
+* `name`
+* `price` (selling price, can override)
+* `cost`  (what this seat costs the airline per-flight, can override per `flight_fare`). default to 0
+* `notes`
 
 add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go crazy to assign codes, eg `YLNR` `Y` for economy, `L` for long-haul, `NR` for non-refundable. You can charge separately for these per-flight and it'll be integrated into the financials)
 
 ## flights
 
-* id
-* flight_number
-* aircraft_id
-* departure_airport_id
-* arrival_airport_id
-* boarding_time (optional)
-* departure_time
-* arrival_time
-* service_type (P: pax, C: Cargo, H: Charter)
-* crew_cost_additional (static $ per-flight for cost of crew added to pilot cost)
-* notes
+* `id`
+* `flight_number`
+* `departure_airport_id`
+* `arrival_airport_id`
+* `boarding_time` (optional)
+* `departure_time`
+* `arrival_time`
+* `crew_cost_additional` (static $ per-flight for cost of crew added to pilot cost)
+* `notes`
 
 (previously called `schedules` in 2.x)
 
-> should `service_type` be derived from the `aircraft`?
+## flight_aircraft
+
+* `id`
+* `flight_id`
+* `aircraft_id`
 
 ## flight_fares
 
-* id
-* flight_id
-* fare_id
-* price 
-* cost (default to 0)
-* capacity
-* notes
+* `id`
+* `flight_id`
+* `fare_id`
+* `price`
+* `cost` (default to 0)
+* `capacity`
+* `notes`
 
 `price` is optional, pull from parent `fare` record if not specified. allows for aircraft to share fare classes, but charge. for instance, a charter flight and pax flight might share the first class `F` code, but the charter aircraft charges higher per-head
 
 ## pirep
 
-* id
-* user_id
-* flight_id
-* aircraft_id (actual used... UI should flag if the `fare.class` differs!!)
+* `id`
+* `user_id`
+* `flight_id`
+* `aircraft_id` (actual used... UI should flag if the `fare.class` differs!!)
 
 ## pirep_flight_fares
 
-* id
-* pirep_id
-* flight_fare_id
-* count
+* `id`
+* `pirep_id`
+* `flight_fare_id`
+* `count`
 
 Each PIREP also has an entry per fare-class, with the actual number of pax who flew. Then we can compare the `count` to `capacity`, and calculate the total revenue cost
