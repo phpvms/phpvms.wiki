@@ -7,15 +7,26 @@ Overall schema. ideal state, I guess. Probably will change.
 * id
 * name
 * registration
+* aircraft_class_id
 * fuel_capacity
 
-## aircraft_cabin
+## aircraft_class
+
+* id
+* class (1 letter)
+* name
+
+preload - (H - heavy, M - medium, S - Small)
+
+## aircraft_fares
 
 * id
 * aircraft_id
-* cabin_id
+* fare_id
+* cost (optional, pull from `fares` table otherwise)
+* capacity
 
-## airports
+## airport
 
 * id
 * icao
@@ -24,16 +35,22 @@ Overall schema. ideal state, I guess. Probably will change.
 * lng
 * fuel_cost
 
-## cabin
+## airport_gate
 
 * id
-* name
+* airport_id
+* aircraft_class_id
+* capacity
 * cost
-* max_count
-* fare_class
-  * Y - economy 
-  * J - business
-  * F - first
+
+## fares
+
+* id
+* code (1 letter)
+* name
+* cost  (base per unit, can override per `aircraft_fare`)
+
+add defaults of: Y - economy, J - business, F - first, C - Cargo
 
 ## flight
 
@@ -47,6 +64,7 @@ Overall schema. ideal state, I guess. Probably will change.
 * bag_count_max
 * pax_count_max
 * revenue
+* service_type (P: pax, C: cargo, H: Charter)
 
 
 
