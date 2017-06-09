@@ -18,6 +18,12 @@
 
 # schema
 
+## airline
+
+* `id`
+* `code`
+* `name`
+
 ## aircraft
 
 * `id`
