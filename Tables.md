@@ -26,7 +26,7 @@ preload - (H - heavy, M - medium, S - Small)
 * cost (optional, pull from `fares` table otherwise)
 * capacity
 
-## airport
+## airports
 
 * id
 * icao
@@ -40,8 +40,12 @@ preload - (H - heavy, M - medium, S - Small)
 * id
 * airport_id
 * aircraft_class_id
-* capacity
+* terminal
+* gate_zone (e.g: C)
+* count  (the number of gates in this zone)
 * cost
+
+`aircraft_class_id` of heavy at `airport_id` has 10 gates (`count`) in zone A, terminal 1, which cost X per gate
 
 ## fares
 
@@ -52,7 +56,7 @@ preload - (H - heavy, M - medium, S - Small)
 
 add defaults of: Y - economy, J - business, F - first, C - Cargo
 
-## flight
+## flights
 
 * id
 * flight_number
