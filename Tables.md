@@ -17,7 +17,7 @@ Overall schema. ideal state, I guess. Probably will change.
 * class (1 letter)
 * name
 
-preload - (H - heavy, M - medium, S - Small)
+preload - (H - heavy, M - medium, S - Small, C - Cargo, H - Charter)
 
 ## aircraft_fares
 
@@ -66,11 +66,13 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo
 * aircraft_id
 * departure_airport_id
 * arrival_airport_id
+* boarding_time (optional)
 * departure_time
 * arrival_time
-* service_type (P: pax, C: cargo, H: Charter)
-* crew_cost_additional ($ per-flight for cost of crew added to pilot cost)
+* service_type (P: pax, C: Cargo, H: Charter)
+* crew_cost_additional (static $ per-flight for cost of crew added to pilot cost)
 
+(previously called `schedules` in 2.x)
 
-
+> should `service_type` be derived from the `aircraft`?
 
