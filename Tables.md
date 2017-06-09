@@ -45,7 +45,7 @@ preload - (H - heavy, M - medium, S - Small)
 * count  (the number of gates in this zone)
 * cost
 
-`aircraft_class_id` of heavy at `airport_id` has 10 gates (`count`) in zone A, terminal 1, which cost X per gate
+aircraft of type heavy (`aircraft_class_id`) at `airport_id` has 10 gates (`count`) in zone A, terminal 1, which cost X per gate (do we really care about the number of gates? keep it for potential scheduling purposes later)
 
 ## fares
 
