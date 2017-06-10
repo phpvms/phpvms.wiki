@@ -6,7 +6,7 @@
 
 ## components
 
-* basic CRUD and admin is generated using [http://labs.infyom.com/laravelgenerator/](InfyOm Laravel Generator)
+* basic CRUD and admin is generated using [InfyOm Laravel Generator](http://labs.infyom.com/laravelgenerator/)
 * roles and permissions generated using [entrust](https://github.com/Zizaco/entrust)
 
 ## code layout and generation
