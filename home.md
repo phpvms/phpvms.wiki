@@ -6,7 +6,7 @@
 
 ## code layout and generation
 
-* basic CRUD and admin is generated using [labs.infyom.com/laravelgenerator/](InfyOm Laravel Generator)
+* basic CRUD and admin is generated using [http://labs.infyom.com/laravelgenerator/](InfyOm Laravel Generator)
 * all data access is done through a `Repository` pattern/layer, in `App\Repositories`
 * all business logic/rules that touch multiple Repositories and/or Models go into `Service` classes - `App\Services`
 
