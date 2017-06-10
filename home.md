@@ -4,9 +4,13 @@
 
 * [follow PSR1/PSR2 style guidelines](http://www.php-fig.org/psr/psr-2/)
 
-## code layout and generation
+## components
 
 * basic CRUD and admin is generated using [http://labs.infyom.com/laravelgenerator/](InfyOm Laravel Generator)
+* roles and permissions generated using [entrust](https://github.com/Zizaco/entrust)
+
+## code layout and generation
+
 * all data access is done through a `Repository` pattern/layer, in `App\Repositories`
 * all business logic/rules that touch multiple Repositories and/or Models go into `Service` classes - `App\Services`
 
