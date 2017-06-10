@@ -42,7 +42,7 @@
 ## aircraft_class
 
 * `id`
-* `class` (1 letter)
+* `code`
 * `name`
 * `notes`
 
