@@ -1,5 +1,8 @@
 how to create addons through laravel
 
+# skinning and templates
+
+// to do
 
 # modifying and augmenting core behavior
 
