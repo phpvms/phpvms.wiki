@@ -8,3 +8,4 @@
 * flightstats
   * [airport api](https://developer.flightstats.com/api-docs/airports/v1)
   * [equipment api](https://developer.flightstats.com/api-docs/equipment/v1)
+  * [weather api](https://developer.flightstats.com/api-docs/weather/v1)
