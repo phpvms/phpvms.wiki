@@ -1,7 +1,8 @@
 ## databases
 
-* [open flights database](https://openflights.org/data.html)
-* [global airport database](http://www.partow.net/miscellaneous/airportdatabase/)
+* [Open Flights database](https://openflights.org/data.html)
+* [Global Airport database](http://www.partow.net/miscellaneous/airportdatabase)
+* [ICAO public maps](http://gis.icao.int/gallery)
 
 ## apis
 
