@@ -1,7 +1,8 @@
 ## charts
 for openlayers + oms
 
-* [Chartbundle](http://www.chartbundle.com/charts/)
+* [WMS Server Search](http://directory.spatineo.com)
+* [Chartbundle](http://www.chartbundle.com/charts)
 
 ## databases
 
