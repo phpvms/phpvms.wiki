@@ -4,6 +4,7 @@ for openlayers + oms
 * [WMS Server Search](http://directory.spatineo.com)
 * [Chartbundle](http://www.chartbundle.com/charts)
 * [ICAO world overlay](http://www.arcgis.com/home/item.html?id=724dfc8916604483a0ab06b4f3cbe57f)
+* [World Nav Chart](http://www.arcgis.com/home/item.html?id=83e5d4e5401143a18b50b853fc63b350) - missing UK, parts of Europe, Canada
 
 ## databases
 
