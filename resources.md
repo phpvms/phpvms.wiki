@@ -1,3 +1,8 @@
+## charts
+for openlayers + oms
+
+* [Chartbundle](http://www.chartbundle.com/charts/)
+
 ## databases
 
 * [Open Flights database](https://openflights.org/data.html)
