@@ -7,6 +7,11 @@ for openlayers + oms
 * [World Nav Chart](http://www.arcgis.com/home/item.html?id=83e5d4e5401143a18b50b853fc63b350) - missing UK, parts of Europe, Canada, Australia
 * [ICAO Map Gallery](http://icao.maps.arcgis.com/home/gallery.html#c=organization&o=modified)
 
+### in use
+
+* [NatGeo_World_Map](https://server.arcgisonline.com/arcgis/rest/services/NatGeo_World_Map/MapServer)
+  * ol.source.ImageArcGISRest
+
 ## databases
 
 * [Open Flights database](https://openflights.org/data.html)
