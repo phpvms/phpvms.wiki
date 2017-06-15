@@ -127,11 +127,15 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go cra
 * `flight_id`
 * `aircraft_id` (actual used... UI should flag if the `fare.class` differs!!)
 * `flight_time` (duration, seconds)
+* `flight_rule` (IFR/VFR)
 * `dpt_dt`
 * `dpt_gate`
 * `arr_dt`
 * `arr_gate`
-* `cruise_altitude`
+* `level`
+* `performance_category`
+* `route`
+* `notes`
 * `raw_data` (json type column?)
 * `boarding_dt` (?)
 * `crew_on_dt` (?)
