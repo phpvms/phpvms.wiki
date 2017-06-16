@@ -5,6 +5,13 @@ for openlayers + oms
 * [openaip](http://www.openaip.net)
 * [rocketroute](https://www.rocketroute.com/airports)
 
+### leaflet plugins of interest
+* [draw geodesic lines](https://github.com/henrythasler/Leaflet.Geodesic)
+* [elevation mapping with points](https://github.com/MrMufflon/Leaflet.Elevation)
+* [timestamp marker points](https://github.com/dwilhelm89/LeafletSlider)
+* [geometric utils](http://makinacorpus.github.io/Leaflet.GeometryUtil)
+
+
 ## wms databases
 
 * [WMS Server Search](http://directory.spatineo.com)
