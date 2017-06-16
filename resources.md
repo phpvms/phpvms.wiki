@@ -23,7 +23,7 @@ for openlayers + oms
   * ol.source.ImageArcGISRest
 
 ## databases
-
+* [OpenAIP Aviation Database](http://openaip.net)
 * [Open Flights database](https://openflights.org/data.html)
 * [Global Airport database](http://www.partow.net/miscellaneous/airportdatabase)
 * [ICAO public maps](http://gis.icao.int/gallery)
