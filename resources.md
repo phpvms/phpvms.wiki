@@ -1,6 +1,7 @@
 ## charts
 for openlayers + oms
 
+* [openaip](http://www.openaip.net)
 * [WMS Server Search](http://directory.spatineo.com)
 * [Chartbundle](http://www.chartbundle.com/charts)
 * [ICAO world overlay](http://www.arcgis.com/home/item.html?id=724dfc8916604483a0ab06b4f3cbe57f)
