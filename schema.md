@@ -117,8 +117,8 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go cra
 ## flight_aircraft
 
 * `id`
-* `flight_id`
 * `aircraft_id`
+* `flight_id`
 
 ## pirep
 
