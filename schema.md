@@ -107,10 +107,8 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go cra
 * `arr_airport_id`
 * `alt_airport_id`
 * `route`
-* `boarding_time` (optional)
 * `dpt_time`
 * `arr_time`
-* `crew_cost_additional` (static $ per-flight for cost of crew added to pilot cost)
 * `notes`
 * `active`
 
