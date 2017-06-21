@@ -165,6 +165,8 @@ Each PIREP also has an entry per fare-class, with the actual number of pax who f
 * `id`
 * `name`
 * `hours`
+* `auto_approve_acars` bool
+* `auto_approve_manual` bool
 * `auto_promote` bool, only admin can promote to this rank
 
 ## users
@@ -173,6 +175,7 @@ Each PIREP also has an entry per fare-class, with the actual number of pax who f
 * `email`
 * `password`
 * `airline_id` their primary airline
+* `rank_id`
 * `home_airport_id` 
 * `current_airport_id` current airport
 * `last_pirep_id`
