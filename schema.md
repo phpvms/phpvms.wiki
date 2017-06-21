@@ -180,6 +180,7 @@ Each PIREP also has an entry per fare-class, with the actual number of pax who f
 * `current_airport_id` current airport
 * `last_pirep_id`
 * `flights` total number of flights
+* `flight_time` unsigned big int, flight time in seconds
 * `balance` pay balance
 * `timezone` unsigned tinyint
 * `active`
