@@ -2,6 +2,7 @@
 
 * ALL times in database are stored in UTC
 * durations are stored in seconds. conversions can happen in code
+* money amounts are type `DOUBLE(19, 2)`
 
 ### field info
 
@@ -120,11 +121,11 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go cra
 * `flight_id`
 * `aircraft_id`
 
-## flight_ranking
+## flight_rank
 
 * `id`
 * `flight_id`
-* `ranking_id`
+* `rank_id`
 * `manual_pay` float, per-hour
 * `acars_pay` float, per-hour
 
@@ -160,7 +161,7 @@ can assign different pay-rates depending if the flight is submitted via ACARS or
 
 Each PIREP also has an entry per fare-class, with the actual number of pax who flew. Then we can compare the `count` to `capacity`, and calculate the total revenue cost
 
-## rankings
+## ranks
 
 * `id`
 * `name`
