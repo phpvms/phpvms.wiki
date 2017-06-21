@@ -19,7 +19,7 @@
 
 # schema
 
-## airline
+## airlines
 
 * `id`
 * `code`
@@ -120,7 +120,17 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go cra
 * `flight_id`
 * `aircraft_id`
 
-## pirep
+## flight_ranking
+
+* `id`
+* `flight_id`
+* `ranking_id`
+* `manual_pay` float, per-hour
+* `acars_pay` float, per-hour
+
+can assign different pay-rates depending if the flight is submitted via ACARS or manually
+
+## pireps
 
 * `id`
 * `user_id`
@@ -149,4 +159,27 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go cra
 * `count` (number of pax within this code)
 
 Each PIREP also has an entry per fare-class, with the actual number of pax who flew. Then we can compare the `count` to `capacity`, and calculate the total revenue cost
+
+## rankings
+
+* `id`
+* `name`
+* `hours`
+* `auto_promote` bool, only admin can promote to this rank
+
+## users
+
+* `id`
+* `email`
+* `password`
+* `airline_id` their primary airline
+* `home_airport_id` 
+* `current_airport_id` current airport
+* `last_pirep_id`
+* `flights` total number of flights
+* `balance` pay balance
+* `timezone` unsigned tinyint
+* `active`
+
+
 
