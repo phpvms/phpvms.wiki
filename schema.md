@@ -81,20 +81,6 @@ can assign different pay-rates depending if the flight is submitted via ACARS or
 * `fuel_cost`
 * `active`
 
-## airport_gate
-
-* `id`
-* `airport_id`
-* `aircraft_class_id`
-* `terminal`
-* `gate_zone` (e.g: C)
-* `count`  (the number of gates in this zone)
-* `cost`
-* `notes`
-* `active`
-
-aircraft of type heavy (`aircraft_class_id`) at `airport_id` has 10 gates (`count`) in zone A, terminal 1, which cost X per gate (do we really care about the number of gates? keep it for potential scheduling purposes later)
-
 ## fares
 
 * `id`
