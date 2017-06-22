@@ -37,6 +37,7 @@
 * `tail_number`
 * `cargo_capacity`
 * `fuel_capacity`
+* `gross_weight`
 * `notes`
 * `active`
 
