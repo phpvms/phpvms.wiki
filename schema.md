@@ -61,6 +61,16 @@ preload - (H - heavy, M - medium, S - Small, C - Cargo, H - Charter)
 
 `price` is optional, pull from parent `fare` record if not specified. allows for aircraft to share fare classes, but charge. for instance, a charter flight and pax flight might share the first class `F` code, but the charter aircraft charges higher per-head
 
+## aircraft_rank
+
+* `id`
+* `aircraft_id`
+* `rank_id`
+* `manual_pay` float, per-hour
+* `acars_pay` float, per-hour
+
+can assign different pay-rates depending if the flight is submitted via ACARS or manually
+
 ## airports
 
 * `id`
@@ -120,16 +130,6 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go cra
 * `id`
 * `flight_id`
 * `aircraft_id`
-
-## flight_rank
-
-* `id`
-* `flight_id`
-* `rank_id`
-* `manual_pay` float, per-hour
-* `acars_pay` float, per-hour
-
-can assign different pay-rates depending if the flight is submitted via ACARS or manually
 
 ## pireps
 
