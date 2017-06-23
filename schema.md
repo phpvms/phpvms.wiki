@@ -43,7 +43,6 @@
 
 ## aircraft_fare
 
-* `id`
 * `aircraft_id`
 * `fare_id`
 * `price`
@@ -93,12 +92,6 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go cra
 
 (previously called `schedules` in 2.x)
 
-## flight_aircraft
-
-* `id`
-* `flight_id` (uuid)
-* `aircraft_id`
-
 ## pireps
 
 * `id` (uuid)
@@ -122,7 +115,6 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go cra
 
 ## pirep_aircraft_fares
 
-* `id`
 * `pirep_id` (uuid)
 * `aircraft_fare_id`
 * `count` (number of pax within this code)
@@ -145,9 +137,13 @@ Each PIREP also has an entry per fare-class, with the actual number of pax who f
 * `name`
 * `type`
 
+## subfleet_flight
+
+* `subfleet_id`
+* `flight_id` (uuid)
+
 ## subfleet_rank
 
-* `id`
 * `subfleet_id`
 * `rank_id`
 * `manual_pay` float, per-hour
