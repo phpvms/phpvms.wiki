@@ -22,13 +22,13 @@
 
 ## airlines
 
-* `id`
+* `id` (uuid)
 * `code`
 * `name`
 
 ## aircraft
 
-* `id`
+* `id` (uuid)
 * `subfleet_id`
 * `name`
 * `icao`
@@ -101,7 +101,7 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go cra
 
 ## pireps
 
-* `id`
+* `id` (uuid)
 * `user_id`
 * `flight_id`
 * `aircraft_id` (actual used... UI should flag if the `fare.class` differs!!)
@@ -157,7 +157,7 @@ can assign different pay-rates depending if the flight is submitted via ACARS or
 
 ## users
 
-* `id`
+* `id` (uuid)
 * `email`
 * `password`
 * `airline_id` their primary airline
