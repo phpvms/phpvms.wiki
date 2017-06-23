@@ -22,13 +22,13 @@
 
 ## airlines
 
-* `id` (uuid)
+* `id`
 * `code`
 * `name`
 
 ## aircraft
 
-* `id` (uuid)
+* `id`
 * `subfleet_id`
 * `name`
 * `icao`
@@ -44,7 +44,7 @@
 ## aircraft_fare
 
 * `id`
-* `aircraft_id` (uuid)
+* `aircraft_id`
 * `fare_id`
 * `price`
 * `cost` (default to 0)
@@ -78,7 +78,7 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go cra
 ## flights
 
 * `id` (uuid)
-* `airline_id` (uuid)
+* `airline_id`
 * `flight_number`
 * `route_code` (multi-leg flights)
 * `route_leg` (multi-leg flights)
@@ -97,7 +97,7 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go cra
 
 * `id`
 * `flight_id` (uuid)
-* `aircraft_id` (uuid)
+* `aircraft_id`
 
 ## pireps
 
@@ -164,7 +164,7 @@ can assign different pay-rates depending if the flight is submitted via ACARS or
 * `rank_id`
 * `home_airport_id` 
 * `current_airport_id` current airport
-* `last_pirep_id`
+* `last_pirep_id` (uuid)
 * `flights` total number of flights
 * `flight_time` unsigned big int, flight time in seconds
 * `balance` pay balance
