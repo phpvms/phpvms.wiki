@@ -44,7 +44,7 @@
 ## aircraft_fare
 
 * `id`
-* `aircraft_id`
+* `aircraft_id` (uuid)
 * `fare_id`
 * `price`
 * `cost` (default to 0)
@@ -77,8 +77,8 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go cra
 
 ## flights
 
-* `id`
-* `airline_id`
+* `id` (uuid)
+* `airline_id` (uuid)
 * `flight_number`
 * `route_code` (multi-leg flights)
 * `route_leg` (multi-leg flights)
@@ -96,14 +96,14 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go cra
 ## flight_aircraft
 
 * `id`
-* `flight_id`
-* `aircraft_id`
+* `flight_id` (uuid)
+* `aircraft_id` (uuid)
 
 ## pireps
 
 * `id` (uuid)
-* `user_id`
-* `flight_id`
+* `user_id` (uuid)
+* `flight_id` (uuid)
 * `aircraft_id` (actual used... UI should flag if the `fare.class` differs!!)
 * `flight_time` (duration, seconds)
 * `flight_rule` (IFR/VFR)
@@ -123,7 +123,7 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go cra
 ## pirep_aircraft_fares
 
 * `id`
-* `pirep_id`
+* `pirep_id` (uuid)
 * `aircraft_fare_id`
 * `count` (number of pax within this code)
 
