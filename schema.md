@@ -29,7 +29,7 @@
 ## aircraft
 
 * `id`
-* `aircraft_class_id`
+* `subfleet_id`
 * `name`
 * `icao`
 * `airport_id` (current location)
@@ -40,15 +40,6 @@
 * `gross_weight`
 * `notes`
 * `active`
-
-## aircraft_class
-
-* `id`
-* `code`
-* `name`
-* `notes`
-
-preload - (H - heavy, M - medium, S - Small, C - Cargo, H - Charter)
 
 ## aircraft_fare
 
@@ -61,16 +52,6 @@ preload - (H - heavy, M - medium, S - Small, C - Cargo, H - Charter)
 * `notes`
 
 `price` is optional, pull from parent `fare` record if not specified. allows for aircraft to share fare classes, but charge. for instance, a charter flight and pax flight might share the first class `F` code, but the charter aircraft charges higher per-head
-
-## aircraft_rank
-
-* `id`
-* `aircraft_id`
-* `rank_id`
-* `manual_pay` float, per-hour
-* `acars_pay` float, per-hour
-
-can assign different pay-rates depending if the flight is submitted via ACARS or manually
 
 ## airports
 
@@ -156,6 +137,23 @@ Each PIREP also has an entry per fare-class, with the actual number of pax who f
 * `auto_approve_acars` bool
 * `auto_approve_manual` bool
 * `auto_promote` bool, only admin can promote to this rank
+
+## subfleets
+
+* `id`
+* `airline_id`
+* `name`
+* `type`
+
+## subfleet_rank
+
+* `id`
+* `subfleet_id`
+* `rank_id`
+* `manual_pay` float, per-hour
+* `acars_pay` float, per-hour
+
+can assign different pay-rates depending if the flight is submitted via ACARS or manually
 
 ## users
 
