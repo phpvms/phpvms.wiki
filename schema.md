@@ -153,7 +153,7 @@ can assign different pay-rates depending if the flight is submitted via ACARS or
 
 ## users
 
-* `id` (uuid)
+* `id`
 * `email`
 * `password`
 * `airline_id` their primary airline
