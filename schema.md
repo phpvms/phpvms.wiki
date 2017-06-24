@@ -37,17 +37,6 @@
 * `notes`
 * `active`
 
-## aircraft_fare
-
-* `aircraft_id`
-* `fare_id`
-* `price`
-* `cost` (default to 0)
-* `capacity`
-* `notes`
-
-`price` is optional, pull from parent `fare` record if not specified. allows for aircraft to share fare classes, but charge. for instance, a charter flight and pax flight might share the first class `F` code, but the charter aircraft charges higher per-head
-
 ## airports
 
 * `id`
