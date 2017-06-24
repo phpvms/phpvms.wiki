@@ -30,9 +30,8 @@
 
 * `id`
 * `subfleet_id`
-* `name`
-* `icao`
 * `airport_id` (current location)
+* `name`
 * `registration`
 * `tail_number`
 * `cargo_capacity`
