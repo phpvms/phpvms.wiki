@@ -34,9 +34,6 @@
 * `name`
 * `registration`
 * `tail_number`
-* `cargo_capacity`
-* `fuel_capacity`
-* `gross_weight`
 * `notes`
 * `active`
 
@@ -135,6 +132,9 @@ Each PIREP also has an entry per fare-class, with the actual number of pax who f
 * `airline_id`
 * `name`
 * `type`
+* `cargo_capacity`
+* `fuel_capacity`
+* `gross_weight`
 
 ## subfleet_flight
 
