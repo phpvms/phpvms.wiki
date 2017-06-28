@@ -114,15 +114,17 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go cra
 
 Hold any optional fields for a PIREP, eg, `level`. Copy the field names over, instead of referencing the `pirep_fields` table... the fields in that table are the fields for manually filing. If a 3rd party application wants to file a PIREP, they can just write the fields, instead of having to write to the fields table and potentially creating a mess of fields.
 
-## pirep_aircraft_fares
+## pirep_fares
 
-* `pirep_id` (uuid)
-* `aircraft_fare_id`
+* `pirep_id` (uuid, pk)
+* `fare_id` (pk)
 * `count` (number of pax within this code)
 
 #### notes
 
-Each PIREP also has an entry per fare-class, with the actual number of pax who flew. Then we can compare the `count` to `capacity`, and calculate the total revenue cost
+Each PIREP also has an entry per fare-class, with the actual number of pax who flew. Then we can compare the `count` to `capacity`, and calculate the total revenue cost.
+
+Fields get loaded via AJAX when an aircraft is selected.
 
 ## ranks
 
