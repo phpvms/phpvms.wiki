@@ -120,6 +120,7 @@ Hold any optional fields for a PIREP, eg, `level`. Copy the field names over, in
 * `count` (number of pax within this code)
 
 #### notes
+
 Each PIREP also has an entry per fare-class, with the actual number of pax who flew. Then we can compare the `count` to `capacity`, and calculate the total revenue cost
 
 ## ranks
@@ -152,6 +153,8 @@ Each PIREP also has an entry per fare-class, with the actual number of pax who f
 * `rank_id`
 * `manual_pay` float, per-hour
 * `acars_pay` float, per-hour
+
+#### notes
 
 can assign different pay-rates depending if the flight is submitted via ACARS or manually
 
