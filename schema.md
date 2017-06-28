@@ -91,6 +91,7 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go cra
 * `level`
 * `route`
 * `notes`
+* `status` (`-1` = rejected, `0` = pending, `1' = accepted)
 * `raw_data` (json type column?)
 
 #### notes
