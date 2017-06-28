@@ -80,23 +80,30 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go cra
 ## pireps
 
 * `id` (uuid)
-* `user_id` (uuid)
+* `user_id`
 * `flight_id` (uuid)
-* `aircraft_id` (actual used... UI should flag if the `fare.class` differs!!)
+* `aircraft_id` 
 * `flight_time` (duration, seconds)
-* `flight_rule` (IFR/VFR)
-* `dpt_dt`
-* `dpt_gate`
-* `arr_dt`
-* `arr_gate`
 * `level`
-* `performance_category`
 * `route`
 * `notes`
 * `raw_data` (json type column?)
-* `boarding_dt` (?)
-* `crew_on_dt` (?)
-* `crew_off_dt` (?)
+
+`aircraft_id` should be actual used... UI should flag if the aircraft assigned is not within the subgroup assigned to the flight
+
+## pirep_fields
+
+* `id`
+* `name`
+* `required` (indicates required on manual)
+
+## pirep_field_values
+
+* `pirep_id` (primary)
+* `field_name` (primary)
+* `value`
+
+Hold any optional fields for a PIREP, eg, `level`. Copy the field names over, instead of referencing the `pirep_fields` table... the fields in that table are the fields for manually filing. If a 3rd party application wants to file a PIREP, they can just write the fields, instead of having to write to the fields table and potentially creating a mess of fields.
 
 ## pirep_aircraft_fares
 
