@@ -57,6 +57,8 @@
 * `notes`
 * `active`
 
+#### notes
+
 add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go crazy to assign codes, eg `YLNR` `Y` for economy, `L` for long-haul, `NR` for non-refundable. You can charge separately for these per-flight and it'll be integrated into the financials)
 
 ## flights
@@ -75,6 +77,8 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go cra
 * `notes`
 * `active`
 
+#### notes
+
 (previously called `schedules` in 2.x)
 
 ## pireps
@@ -88,6 +92,8 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go cra
 * `route`
 * `notes`
 * `raw_data` (json type column?)
+
+#### notes
 
 `aircraft_id` should be actual used... UI should flag if the aircraft assigned is not within the subgroup assigned to the flight
 
@@ -103,6 +109,8 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go cra
 * `field_name` (primary)
 * `value`
 
+#### notes
+
 Hold any optional fields for a PIREP, eg, `level`. Copy the field names over, instead of referencing the `pirep_fields` table... the fields in that table are the fields for manually filing. If a 3rd party application wants to file a PIREP, they can just write the fields, instead of having to write to the fields table and potentially creating a mess of fields.
 
 ## pirep_aircraft_fares
@@ -111,6 +119,7 @@ Hold any optional fields for a PIREP, eg, `level`. Copy the field names over, in
 * `aircraft_fare_id`
 * `count` (number of pax within this code)
 
+#### notes
 Each PIREP also has an entry per fare-class, with the actual number of pax who flew. Then we can compare the `count` to `capacity`, and calculate the total revenue cost
 
 ## ranks
