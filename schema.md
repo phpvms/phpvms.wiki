@@ -87,6 +87,10 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go cra
 * `user_id`
 * `flight_id` (uuid)
 * `aircraft_id` 
+* `route_code` (multi-leg flights)
+* `route_leg` (multi-leg flights)
+* `dpt_airport_id`
+* `arr_airport_id`
 * `flight_time` (duration, seconds)
 * `level`
 * `route`
