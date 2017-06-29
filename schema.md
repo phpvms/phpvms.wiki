@@ -149,6 +149,12 @@ Fields get loaded via AJAX when an aircraft is selected.
 * `fuel_capacity`
 * `gross_weight`
 
+## subfleet_expenses
+
+* `subfleet_id` (pk)
+* `name` (pk)
+* `cost`
+
 ## subfleet_flight
 
 * `subfleet_id`
