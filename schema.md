@@ -92,6 +92,9 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go cra
 * `dpt_airport_id`
 * `arr_airport_id`
 * `flight_time` (duration, seconds)
+* `gross_weight`
+* `starting_fuel`
+* `landing_fuel`
 * `level`
 * `route`
 * `notes`
@@ -101,6 +104,15 @@ add defaults of: Y - economy, J - business, F - first, C - Cargo. You can go cra
 #### notes
 
 `aircraft_id` should be actual used... UI should flag if the aircraft assigned is not within the subgroup assigned to the flight
+
+## pirep_expenses
+
+* `id`
+* `pirep_id`
+* `name`
+* `value`
+
+Line items for expenses, e.g, fuel costs, landing fees, etc.
 
 ## pirep_fields
 
