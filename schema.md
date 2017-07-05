@@ -44,7 +44,9 @@
 * `name`
 * `lat`
 * `lng`
-* `fuel_cost`
+* `fuel_100ll`
+* `fuel_jeta`
+* `fuel_mogas`
 * `active`
 
 ## fares
