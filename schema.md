@@ -157,6 +157,7 @@ Fields get loaded via AJAX when an aircraft is selected.
 * `airline_id`
 * `name`
 * `type`
+* `fuel_type` (ENUM)
 * `cargo_capacity`
 * `fuel_capacity`
 * `gross_weight`
