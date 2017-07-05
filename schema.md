@@ -202,5 +202,11 @@ can assign different pay-rates depending if the flight is submitted via ACARS or
 * `timezone` unsigned tinyint
 * `active`
 
+## user_assignments
 
+* `id`
+* `user_id`
+* `flight_id`
+
+Admin/someone can assign flights to users
 
