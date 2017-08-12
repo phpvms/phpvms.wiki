@@ -1,7 +1,7 @@
 ## general definitions and rules:
 
 * ALL times in database are stored in UTC
-* durations are stored in seconds. conversions can happen in code
+* durations are stored in seconds. conversions can happen in code (there is a facade for this `\App\Facades\Utils::secondsToTime()`)
 * money amounts are type `DOUBLE(19, 2)`
 
 ### field info
