@@ -18,7 +18,7 @@ To be able to publish to composer, add `joshbrw/laravel-module-installer` as a d
 
 See [joshbrw/laravel-module-installer](https://github.com/joshbrw/laravel-module-installer) for additional information.
 
-## Data Access
+## Database Access
 
 While you can use and import models directly, it's recommended to use the repositories, in the [app/Repositories](/nabeelio/phpvms/tree/master/app/Repositories) are listed [here](https://github.com/andersao/l5-repository#prettusrepositorycontractsrepositoryinterface). Repositories give the added benefits of automatically caching and flushing the cache when data is added/updated.
 
@@ -44,6 +44,12 @@ class PirepAcceptedListener {
     }
 }
 ```
+
+### Models
+
+The `handle()` methods of events are passed models, and repositories also return Model objects. See the [Laravel Model Documentation](https://laravel.com/docs/5.5/eloquent) for more details on how to work with models.
+
+**Do not use SQL directly**
 
 ## Templating
 
