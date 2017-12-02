@@ -25,7 +25,8 @@ use App\Repositories\PirepRepository;
 class PirepAcceptedListener {
     private $pirepRepo;
 
-    // You can pass as many Repositories in as your wish. See the app\Controllers for more examples
+    // You can pass as many Repositories in as your wish. 
+    // See the app\Controllers for more examples
     public function __construct(PirepRepository $pirepRepo) {
         $this->pirepRepo = $pirepRepo;
     }
