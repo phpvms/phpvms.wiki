@@ -46,6 +46,8 @@ class PirepAcceptedListener {
 }
 ```
 
+The methods in the repositories largely mirror the Model methods, but can automatically handle searches, etc. The docs for the repositories [are available here](https://github.com/andersao/l5-repository#prettusrepositorycontractsrepositoryinterface)
+
 ## Models
 
 The `handle()` methods of events are passed models, and repositories also return Model objects. See the [Laravel Model Documentation](https://laravel.com/docs/5.5/eloquent) for more details on how to work with models.
