@@ -31,6 +31,7 @@ use App\Events\PirepAccepted;
 use App\Repositories\PirepRepository;
 
 class PirepAcceptedListener {
+
     private $pirepRepo;
 
     // You can pass as many Repositories in as your wish. 
