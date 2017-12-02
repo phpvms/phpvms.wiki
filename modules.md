@@ -12,6 +12,12 @@ Which generates the basic structure in the `/modules` folder.
 
 By default, routes will be prefixed with `ModuleName`. So if it's called `Bidding`, then routes will start with `/bidding`. A `/bidding/admin` is also added by default, and can be disabled/removed by editing the `modules/{ModuleName}/Http/routes.php` file.
 
+### Automatic Installation
+
+To be able to publish to composer, add `joshbrw/laravel-module-installer` as a dependency in your module's `composer.json` file, and then set the `type` in the `composer.json` file to `laravel-module`. Then a user can run `composer require your/module` from Packagist to install.
+
+See [joshbrw/laravel-module-installer](https://github.com/joshbrw/laravel-module-installer) for additional information.
+
 ## Data Access
 
 While you can use and import models directly, it's recommended to use the repositories, in the [app/Repositories](/nabeelio/phpvms/tree/master/app/Repositories) are listed [here](https://github.com/andersao/l5-repository#prettusrepositorycontractsrepositoryinterface). Repositories give the added benefits of automatically caching and flushing the cache when data is added/updated.
