@@ -18,7 +18,9 @@ To be able to publish to composer, add `joshbrw/laravel-module-installer` as a d
 
 See [joshbrw/laravel-module-installer](https://github.com/joshbrw/laravel-module-installer) for additional information.
 
-# Database Access
+# Data Access
+
+## Database
 
 While you can use and import models directly, it's recommended to use the repositories, in the [app/Repositories](/nabeelio/phpvms/tree/master/app/Repositories) are listed [here](https://github.com/andersao/l5-repository#prettusrepositorycontractsrepositoryinterface). Repositories give the added benefits of automatically caching and flushing the cache when data is added/updated.
 
@@ -53,6 +55,10 @@ The methods in the repositories largely mirror the Model methods, but can automa
 The `handle()` methods of events are passed models, and repositories also return Model objects. See the [Laravel Model Documentation](https://laravel.com/docs/5.5/eloquent) for more details on how to work with models.
 
 **Do not use SQL directly**
+
+## Service Layer
+
+When multiple models/repositories/steps are involved in a task, they should be written as a `Service` class. For example, when filing a PIREP,  there are changes made to the `PIREP` model, but also to the `User` model, one or more events are dispatched, etc. Instead of putting all of this logic into a Controller or directly into a Model, a Service class should be defined, which ties all these steps together. This helps with testing and debugging, and portability. In the PIREP example, it can be filed through a web interface, or a RESTful interface. A Service class allows for both of these to use the same logic without reusing code.
 
 ## Adding tables and migrations
 
