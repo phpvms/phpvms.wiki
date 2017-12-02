@@ -10,9 +10,35 @@ Which generates the basic structure in the `/modules` folder.
 
 By default, routes will be prefixed with `ModuleName`. So if it's called `Bidding`, then routes will start with `/bidding`. A `/bidding/admin` is also added by default, and can be disabled/removed by editing the `modules/{ModuleName}/Http/routes.php` file.
 
+## Data Access
+
+While you can use and import models directly, it's recommended to use the repositories, in the [app/Repositories](/nabeelio/phpvms/tree/master/app/Repositories) are listed [here](https://github.com/andersao/l5-repository#prettusrepositorycontractsrepositoryinterface). Repositories give the added benefits of automatically caching and flushing the cache when data is added/updated.
+
+The recommended method is to use [Automatic Injection](https://laravel.com/docs/5.5/container#automatic-injection), which would involve adding a constructor to your Listener, as such:
+
+```php
+namespace Modules\Sample\Listeners;
+
+use App\Events\PirepAccepted;
+use App\Repositories\PirepRepository;
+
+class PirepAcceptedListener {
+    private $pirepRepo;
+
+    // You can pass as many Repositories in as your wish. See the app\Controllers for more examples
+    public function __construct(PirepRepository $pirepRepo) {
+        $this->pirepRepo = $pirepRepo;
+    }
+
+    public function handle(PirepAccepted $pirep) {
+        Log::info('Received PIREP', [$pirep]);
+    }
+}
+```
+
 ## Templating
 
-Templates are placed in `modules/{ModuleName}/Resources/views`
+Templates are placed in `modules/{ModuleName}/Resources/views`. 
 
 ## Listening to events
 
