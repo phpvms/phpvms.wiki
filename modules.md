@@ -51,6 +51,10 @@ The `handle()` methods of events are passed models, and repositories also return
 
 **Do not use SQL directly**
 
+## Adding tables and migrations
+
+### TODO
+
 # Templating
 
 Templates are placed in `modules/{ModuleName}/Resources/views`. If someone wants to modify the views, it's recommended that they either run `php artisan vendor:publish` or they copy the templates into the `resources/views/module/$moduleName` folder (look at the `$viewPath` value in the `registerViews()` method in the `$MODULE/Providers/$ModuleServiceProvider.php` file for the exact path if you're unsure).
