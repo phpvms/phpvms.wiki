@@ -1,3 +1,5 @@
+At their core, the module system uses [laravel-modules](https://nwidart.com/laravel-modules/v2/introduction). The stubs are modified so the generation create the structure that is compatible with the phpVMS codebase.
+
 ## Basic Scaffold Generation
 
 To generate a module, run:
@@ -39,7 +41,7 @@ class PirepAcceptedListener {
 
 ## Templating
 
-Templates are placed in `modules/{ModuleName}/Resources/views`. 
+Templates are placed in `modules/{ModuleName}/Resources/views`. If someone wants to modify the views, it's recommended that they either run `php artisan vendor:publish` or they copy the templates into the `resources/views/module/$moduleName` folder (look at the `$viewPath` value in the `registerViews()` method in the `$MODULE/Providers/$ModuleServiceProvider.php` file for the exact path if you're unsure).
 
 ## Listening to events
 
