@@ -16,4 +16,13 @@ Templates are placed in `modules/{ModuleName}/Resources/views`
 
 ## Listening to events
 
-TODO
+Available events from the main app are listed in the [app/Events](/nabeelio/phpvms/tree/master/app/Events) directory. Subscribing to events follows the [Laravel Events](https://laravel.com/docs/5.5/events#event-subscribers) format. Create the event listener in your `$MODULE\Listeners` folder (e.g, `PirepAcceptedListener`), and then register it in your `$MODULE\Providers\EventServiceProvider` folder, in the `$listen` section, like:
+
+```php
+protected $listen = [
+    'App\Events\PirepAccepted' => [
+        'Modules\Sample\Listeners\PirepAcceptedListener',
+    ],
+];
+```
+To see the data passed, just look in the Event class.
