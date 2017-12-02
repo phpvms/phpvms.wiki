@@ -1,6 +1,6 @@
 At their core, the module system uses [laravel-modules](https://nwidart.com/laravel-modules/v2/introduction). The stubs are modified so the generation create the structure that is compatible with the phpVMS codebase.
 
-## Basic Scaffold Generation
+# Basic Scaffold Generation
 
 To generate a module, run:
 
@@ -12,13 +12,13 @@ Which generates the basic structure in the `/modules` folder.
 
 By default, routes will be prefixed with `ModuleName`. So if it's called `Bidding`, then routes will start with `/bidding`. A `/bidding/admin` is also added by default, and can be disabled/removed by editing the `modules/{ModuleName}/Http/routes.php` file.
 
-### Automatic Installation
+## Automatic Installation
 
 To be able to publish to composer, add `joshbrw/laravel-module-installer` as a dependency in your module's `composer.json` file, and then set the `type` in the `composer.json` file to `laravel-module`. Then a user can run `composer require your/module` from Packagist to install.
 
 See [joshbrw/laravel-module-installer](https://github.com/joshbrw/laravel-module-installer) for additional information.
 
-## Database Access
+# Database Access
 
 While you can use and import models directly, it's recommended to use the repositories, in the [app/Repositories](/nabeelio/phpvms/tree/master/app/Repositories) are listed [here](https://github.com/andersao/l5-repository#prettusrepositorycontractsrepositoryinterface). Repositories give the added benefits of automatically caching and flushing the cache when data is added/updated.
 
@@ -45,17 +45,17 @@ class PirepAcceptedListener {
 }
 ```
 
-### Models
+## Models
 
 The `handle()` methods of events are passed models, and repositories also return Model objects. See the [Laravel Model Documentation](https://laravel.com/docs/5.5/eloquent) for more details on how to work with models.
 
 **Do not use SQL directly**
 
-## Templating
+# Templating
 
 Templates are placed in `modules/{ModuleName}/Resources/views`. If someone wants to modify the views, it's recommended that they either run `php artisan vendor:publish` or they copy the templates into the `resources/views/module/$moduleName` folder (look at the `$viewPath` value in the `registerViews()` method in the `$MODULE/Providers/$ModuleServiceProvider.php` file for the exact path if you're unsure).
 
-## Listening to events
+# Listening to events
 
 Available events from the main app are listed in the [app/Events](/nabeelio/phpvms/tree/master/app/Events) directory. Subscribing to events follows the [Laravel Events](https://laravel.com/docs/5.5/events#event-subscribers) format. Create the event listener in your `$MODULE\Listeners` folder (e.g, `PirepAcceptedListener`), and then register it in your `$MODULE\Providers\EventServiceProvider` folder, in the `$listen` section, like:
 
