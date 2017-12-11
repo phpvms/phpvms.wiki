@@ -18,6 +18,10 @@ To be able to publish to composer, add `joshbrw/laravel-module-installer` as a d
 
 See [joshbrw/laravel-module-installer](https://github.com/joshbrw/laravel-module-installer) for additional information.
 
+# User Authentication
+
+Each user is given an API key (and can regenerate it) when they register. Requests to a phpVMS API will require an `Authorization` header, with this key. Addons can take advantage of this by adding the middleware to their routes (`TBD`).
+
 # Data Access
 
 ## Database
