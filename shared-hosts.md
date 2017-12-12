@@ -7,9 +7,10 @@ There are several options for installing on shared hosts, especially since *only
 1. Install phpvms parallel to your `public_html` folder. It should look something like this (typical on cPanel hosts)
 
 ```
-   /phpvms
-   /public_html
-   /logs
+/home
+   phpvms
+   public_html
+   logs
 ```
 
 ```bash
