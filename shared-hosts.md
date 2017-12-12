@@ -13,8 +13,18 @@ There are several options for installing on shared hosts, especially since *only
    logs
 ```
 
+Next login via SSH, and run these commands:
+
 ```bash
-# steps
+# First create a backup
+cp -R public_html public_html_backup
+
+# Move all the files to the phpvms directory
+mv public_html/ phpvms/public/
+
+# Remove the public_html and then create the symlink
+rm -rf public_html
+ln -s public_html phpvms/public
 ```
 
 ## Creating a `www` subdomain
