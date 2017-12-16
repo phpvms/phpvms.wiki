@@ -33,7 +33,7 @@ This is similar to above, however, doesn't require SSH access, but does require 
 
 1. Place phpvms parallel to your `public_html` folder (as with the above step). 
 2. Copy all of the contents of the `phpvms/public` folder to the folder you want (e.g, the root of `public_html`). 
-3. Open the `index.php file, and edit the two `require` commands, to point to the `phpvms` directory. For example, if your `phpvms` directory is next to `public_html`, and you copied the `phpvms/public/` contents into the root of `public_html`, the changes would look like (only changes shown)
+3. Open the `index.php` file, and edit the two `require` commands, to point to the `phpvms` directory. For example, if your `phpvms` directory is next to `public_html`, and you copied the `phpvms/public/` contents into the root of `public_html`, the changes would look like (only changes shown)
 
 ```php
 # Change line 13 to:
