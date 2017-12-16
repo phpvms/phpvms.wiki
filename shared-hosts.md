@@ -44,7 +44,7 @@ Next, open the `phpvms/bootstrap/app.php`, and change the reverse path:
 ```php
 $app->bind('path.public', function () {
     # This line needs to change to the folder the index.php lives in
-    # Will be made as an option, one day, so it doesn't get overwritten
+    # Will be made as an option, so it doesn't get overwritten
     return __DIR__.'/../../public_html';
 });
 ```
