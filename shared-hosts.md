@@ -36,13 +36,10 @@ This is similar to above, however, this doesn't require SSH access, but does req
 3. Open the `index.php` file, and edit the two `require` commands, to point to the `phpvms` directory. For example, if your `phpvms` directory is next to `public_html`, and you copied the `phpvms/public/` contents into the root of `public_html`, the changes would look like (only changes shown)
 
 ```php
-# Change line 13 to:
-require __DIR__.'/../phpvms/bootstrap/autoload.php';
-
-# Change line 18 to:
-$app = require_once __DIR__.'/../phpvms/bootstrap/app.php';
+# Change line 13:
+$path_to_phpvms_folder = __DIR__.'/../phpvms/';
 ```
-Next, open the `phpvms/bootstrap/app.php`, and change these lines:
+Next, open the `phpvms/bootstrap/app.php`, and change the reverse path:
 
 ```php
 $app->bind('path.public', function () {
