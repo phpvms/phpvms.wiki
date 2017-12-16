@@ -29,7 +29,7 @@ ln -s public_html phpvms/public
 
 ## Copying the `/public` folder contents
 
-This is similar to above, however, doesn't require SSH access, but does require some editing (edits will be made easier following some testing).
+This is similar to above, however, this doesn't require SSH access, but does require some editing of files to point to the proper paths (edits will be made easier following some testing to make sure this works).
 
 1. Place phpvms parallel to your `public_html` folder (as with the above step). 
 2. Copy all of the contents of the `phpvms/public` folder to the folder you want (e.g, the root of `public_html`). 
@@ -50,3 +50,5 @@ $app->bind('path.public', function () {
     return __DIR__.'/../../public_html';
 });
 ```
+
+If you would rather use absolute paths, that is fine as well.
