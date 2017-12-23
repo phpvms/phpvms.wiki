@@ -1,10 +1,10 @@
 There are several options for installing on shared hosts, especially since *only* the `public` folder should be exposed
 
-## Just upload it
+## Method 1. Just upload it
 
 You can just upload the files like normal, and then visit the installer as `yoursite.com/install` (or just go to `yoursite.com` and it'll redirect you go the installer)
 
-## Copying the `/public` folder contents
+## Method 2. Copying the `/public` folder contents
 
 This is similar to above, however, this doesn't require SSH access, but does require some editing of files to point to the proper paths (edits will be made easier following some testing to make sure this works).
 
