@@ -1,8 +1,12 @@
 There are several options for installing on shared hosts, especially since *only* the `public` folder should be exposed
 
+## Just upload it
+
+You can just upload the files like normal, and then visit the installer as `yoursite.com/install` (or just go to `yoursite.com` and it'll redirect you go the installer)
+
 ## Re-direct `public_html` to `phpvms/public`
 
-*This requires SSH access*, and involves moving everything from your `public_html` folder into the `phpvms` folder, and then creating a symlink from `public_html` to `phpvms/public`.
+This method is a bit more secure, but is more complicated. *This requires SSH access*, and involves moving everything from your `public_html` folder into the `phpvms` folder, and then creating a symlink from `public_html` to `phpvms/public`.
 
 1. Install phpvms parallel to your `public_html` folder. It should look something like this (typical on cPanel hosts)
 
