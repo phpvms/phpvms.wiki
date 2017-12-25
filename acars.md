@@ -14,20 +14,16 @@ All ACARS API calls are done with the user's API key ([see the REST Interface pa
 
 Example:
 
-```php
-$response = $httpClient->post('/api/pirep/prefile', [
-    'json' => [
-        'airline_id'            => '{THE AIRLINE ID FOR THE FLIGHT}',
-        'aircraft_id'           => '{THE AIRCRAFT ID FOR THE FLIGHT}',
-        'flight_id'             => '{THE ID OF THE FLIGHT}',
-        'dpt_airport'           => '{ICAO OF THE DEPARTURE AIRPORT}',
-        'arr_airport'           => '{ICAO OF THE ARRIVAL AIRPORT}',
-        'altitude'              => '{PLANNED ALTITUDE}',
-        'planned_flight_time'   => '{ESTIMATED FLIGHT TIME IN MINUTES}',
-        'route'                 => '{PLANNED FLIGHT ROUTE}',
-    ]
-]);
-
-$body = \json_decode($response->getBody()->getContents());
-return $body->id; // THIS IS THE PIREP ID
+```http
+POST /api/pirep/prefile
+{
+   "airline_id": "{THE AIRLINE ID FOR THE FLIGHT}",
+   "aircraft_id": "{THE AIRCRAFT ID FOR THE FLIGHT}",
+   "flight_id": "{THE ID OF THE FLIGHT}",
+   "dpt_airport": "{ICAO OF THE DEPARTURE AIRPORT}",
+   "arr_airport": "{ICAO OF THE ARRIVAL AIRPORT}",
+   "altitude": {PLANNED ALTITUDE},
+   "planned_flight_time": {ESTIMATED FLIGHT TIME IN MINUTES},
+   "route": "{PLANNED FLIGHT ROUTE}"
+}
 ```
