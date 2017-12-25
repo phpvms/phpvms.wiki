@@ -15,7 +15,7 @@ All ACARS API calls are done with the user's API key ([see the REST Interface pa
 Example:
 
 ```php
-$response = $this->httpClient->post('/api/pirep/prefile', [
+$response = $httpClient->post('/api/pirep/prefile', [
     'json' => [
         'airline_id'            => '{THE AIRLINE ID FOR THE FLIGHT}',
         'aircraft_id'           => '{THE AIRCRAFT ID FOR THE FLIGHT}',
