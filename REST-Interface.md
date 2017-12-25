@@ -6,4 +6,8 @@ Each user is given an API key (and can regenerate it) when they register. Reques
 
 # REST APIs Available
 
-TBD
+## PIREPs
+
+```http
+GET /api/pireps/{ID} - Retrieve the PIREP information
+```
