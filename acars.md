@@ -27,3 +27,22 @@ POST /api/pirep/prefile
    "route": "{PLANNED FLIGHT ROUTE}"
 }
 ```
+
+## 2. ACARS data updates
+
+```http
+POST /api/pirep/{PIREP ID}/acars
+{
+   "lat":         -37.024312,
+   "lon":         53.297282,
+   "log":         [ANY STRING, OPTIONAL],
+   "heading":     [INTEGER, OPTIONAL],
+   "altitude":    [INTEGER, OPTIONAL],
+   "vs":          [INTEGER, OPTIONAL],
+   "gs":          [UNSIGNED INTEGER, OPTIONAL],
+   "transponder": [UNSIGNED INTEGER, OPTIONAL],
+   "autopilot":   [STRING, OPTIONAL],
+   "fuel_flow":   [FLOAT, OPTIONAL],
+   "sim_time":    [STRING, OPTIONAL]
+}
+```
