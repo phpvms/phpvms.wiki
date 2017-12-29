@@ -12,8 +12,27 @@ Content-type: application/json
 
 # REST APIs Available
 
+## User
+
+```http
+GET /api/user - Returns the user's information, including bids, etc
+```
+
+## Airports
+
+```http
+GET /api/airports/{ICAO} - Get the details about an airport
+```
+
+## Flights
+
+```http
+GET /api/flight/{FLIGHT ID} - Return details about a given flight
+```
+
 ## PIREPs
 
 ```http
-GET /api/pireps/{ID} - Retrieve the PIREP information
+GET /api/pireps/{PIREP ID} - Retrieve the PIREP information
+GET /api/pireps/{PIREP ID}/acars - Get the ACARS data in GeoJSON format
 ```
