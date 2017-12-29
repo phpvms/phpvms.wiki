@@ -15,13 +15,13 @@ All ACARS API calls are done with the user's API key ([see the REST Interface pa
 Example:
 
 ```http
-POST /api/pirep/prefile
+POST /api/pireps/prefile
 {
    "airline_id": "{THE AIRLINE ID FOR THE FLIGHT}",
    "aircraft_id": "{THE AIRCRAFT ID FOR THE FLIGHT}",
    "flight_id": "{THE ID OF THE FLIGHT}",
-   "dpt_airport": "{ICAO OF THE DEPARTURE AIRPORT}",
-   "arr_airport": "{ICAO OF THE ARRIVAL AIRPORT}",
+   "dpt_airport_id": "{ICAO OF THE DEPARTURE AIRPORT}",
+   "arr_airport_id": "{ICAO OF THE ARRIVAL AIRPORT}",
    "altitude": {PLANNED ALTITUDE},
    "planned_flight_time": {ESTIMATED FLIGHT TIME IN MINUTES},
    "route": "{PLANNED FLIGHT ROUTE}"
@@ -31,7 +31,7 @@ POST /api/pirep/prefile
 ## 2. ACARS data updates
 
 ```http
-POST /api/pirep/{PIREP ID}/acars
+POST /api/pireps/{PIREP ID}/acars
 {
    "lat":         -37.024312,
    "lon":         53.297282,
@@ -44,5 +44,16 @@ POST /api/pirep/{PIREP ID}/acars
    "autopilot":   [STRING, OPTIONAL],
    "fuel_flow":   [FLOAT, OPTIONAL],
    "sim_time":    [STRING, OPTIONAL]
+}
+```
+
+## 3. File PIREP
+
+Any data is optional in this step. The data supplied will be updated in the main PIREP itself.
+
+```http
+POST /api/pireps/{PIREP ID}/file
+{
+
 }
 ```
