@@ -15,12 +15,16 @@ Content-type: application/json
 ```php
 $api_key = 'YOUR API KEY';
 $url = "http://your-site.com/api/user";
+$headers = [
+    'Authorization:' . $api_key,
+    'Content-type:application/json',
+];
 
 $ch = curl_init();
 
 curl_setopt($ch,CURLOPT_URL,$url);
 curl_setopt($ch,CURLOPT_RETURNTRANSFER,true);
-curl_setopt($ch, CURLOPT_HTTPHEADER, array('Authorization:'.$api_key,'Content-Type: application/json'));
+curl_setopt($ch, CURLOPT_HTTPHEADER, $headers);
 
 json_response = \json_decode(curl_exec($ch));
 curl_close($ch);
