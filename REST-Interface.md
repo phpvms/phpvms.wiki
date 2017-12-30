@@ -16,7 +16,7 @@ Content-type: application/json
 $api_key = 'YOUR API KEY';
 $url = "http://your-site.com/api/user";
 $headers = [
-    'Authorization:' . $api_key,
+    'X-API-Key:' . $api_key,
     'Content-type:application/json',
 ];
 
