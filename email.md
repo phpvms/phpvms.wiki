@@ -1,5 +1,3 @@
-## Recommended services
-
 I recommend using a 3rd party service for sending email. They usually offer SMTP support, and great logging and analytics. The services I recommend and use:
 
 * [Sparkpost](http://www.sparkpost.com) - Free up to 100k messages/month
