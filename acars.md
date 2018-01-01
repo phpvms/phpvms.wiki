@@ -22,7 +22,7 @@ POST /api/pireps/prefile
    "flight_id": "{THE ID OF THE FLIGHT}",
    "dpt_airport_id": "{ICAO OF THE DEPARTURE AIRPORT}",
    "arr_airport_id": "{ICAO OF THE ARRIVAL AIRPORT}",
-   "altitude": {PLANNED ALTITUDE},
+   "level": {PLANNED ALTITUDE},
    "planned_flight_time": {ESTIMATED FLIGHT TIME IN MINUTES},
    "route": "{PLANNED FLIGHT ROUTE}"
 }
