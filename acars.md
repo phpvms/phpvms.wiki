@@ -31,7 +31,7 @@ POST /api/pireps/prefile
 ## 2. ACARS data updates
 
 ```http
-POST /api/pireps/{PIREP ID}/acars
+POST /api/pireps/{PIREP ID}/acars/position
 {
    "lat":         -37.024312,
    "lon":         53.297282,
