@@ -89,6 +89,11 @@ POST /api/pireps/{PIREP ID}/acars/position
 	]
 }
 ```
+You can also retrieve all of the position updates, in case you want to reconcile. Each waypoint is assigned an ID.
+
+```http
+GET /api/pireps/{PIREP ID}/acars/position
+```
 
 ## 4. ACARS log updates
 
