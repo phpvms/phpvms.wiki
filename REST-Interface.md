@@ -2,7 +2,7 @@ phpVMS has a REST-api for integration with any standalone programs, including an
 
 # Authentication and Authorization
 
-Each user is given an API key (and can regenerate it) when they register. Requests to a phpVMS API will require an `X-API-Key` header, with this key. Addons can take advantage of this by adding the middleware to their routes (`TBD`).
+Each user is given an API key (and can regenerate it) when they register. Requests to a phpVMS API will require an `X-API-Key` header, with this key. Addons can take advantage of this by adding the `api.auth` middleware to their route group.
 
 ```http
 X-API-Key: {user API key}
