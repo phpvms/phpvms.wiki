@@ -32,7 +32,7 @@ curl_close($ch);
 echo $json_response;
 ```
 
-# REST APIs Available
+# APIs Available
 
 ## User
 
