@@ -92,15 +92,20 @@ GET /api/user - Returns the user's information, including bids, etc
 GET /api/airports - Get all of the airports, paginated list
 GET /api/airports/hubs - Get all of the hubs, paginated list
 GET /api/airports/{ICAO} - Get the details about an airport
-GET /api/airports/{ICAO}/lookup - Get the details about an airport, but proxies the call to vaCentral
+GET /api/airports/{ICAO}/lookup - Get the details about an airport, but 
+  proxies the call to vaCentral
 ```
 
 ## Fleet
 
 ```http
-GET /api/fleet - Get all of the subfleets and aircraft under the fleet. Includes the fare and airline information. Paginated
-GET /api/aircraft/{id} - Return information about an aircraft, including the subfleet information
-  Query string parameters: ?type=registration|tail_number|icao. Default/blank is the DB ID
+GET /api/fleet - Get all of the subfleets and aircraft under the fleet. 
+  Includes the fare and airline information. Paginated
+GET /api/aircraft/{id} - Return information about an aircraft, including 
+  the subfleet information
+
+Query string parameters: ?type=registration|tail_number|icao. 
+  Default/blank is the DB ID
 ```
 
 ## Flights
@@ -115,11 +120,11 @@ GET /api/flights/search - Do a search for a flight
 Query String Example:
 /api/flights/search?depicao=KJFK&arricao=KAUS
 
-airline_id - ID of the airline
-depicao - Departure airport code
-arricao - Arrival airport code
-flight_number - Can be a partial match
-route_code
+  airline_id - ID of the airline
+  depicao - Departure airport code
+  arricao - Arrival airport code
+  flight_number - Can be a partial match
+  route_code
 ```
 
 ## PIREPs
