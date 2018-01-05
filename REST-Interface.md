@@ -87,6 +87,7 @@ GET /api/pireps/{PIREP ID}/route - Retrieve the route
 GET /api/pireps/{PIREP ID}/acars/geojson - Get the ACARS data in GeoJSON format
 GET /api/pireps/{PIREP ID}/acars/positions - Get the ACARS data in plain rows
 ```
+[See the ACARS documentation](https://github.com/nabeelio/phpvms/wiki/acars) for details about the PIREPs and ACARS API details
 
 ## Users
 
