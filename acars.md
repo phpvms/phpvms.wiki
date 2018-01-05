@@ -34,7 +34,7 @@ POST /api/pireps/prefile
 
 ## 2. Route step
 
-After a PIREP has been prefiled, you can also set the route for the PIREP. These route waypoints don't need to exist server-side, since the coordinates are also stores
+After a PIREP has been prefiled, you can also set the route for the PIREP. These route navpoints don't need to exist or be imported server-side (e.g, updating the nav database), since the coordinates are also stored
 
 ```http
 POST /api/pireps/{PIREP ID}/route
