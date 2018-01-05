@@ -32,6 +32,20 @@ curl_close($ch);
 echo $json_response;
 ```
 
+## Errors
+
+### Unauthorized
+
+The standard HTTP 401 error code is returned if the API key is invalid, or the user is disallowed from API access. The `message` parameter will offer more error.
+
+### Not Found
+
+`404` is returned if an entity is not found
+
+### Validation Errors
+
+`400`, with details in the `message` parameter about the bad input.
+
 # APIs Available
 
 ## User
