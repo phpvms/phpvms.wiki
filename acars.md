@@ -55,7 +55,26 @@ POST /api/pireps/{PIREP ID}/acars/position
 }
 ```
 
-## 3. File PIREP
+## 3. ACARS log updates
+
+ACARS log updates are provided as a list of objects. You can provide one, or many as a batch update
+
+```http
+POST /api/pireps/{PIREP ID}/acars/log
+{
+	"logs": [
+		{
+		   "log":         [ANY STRING, REQUIRED],
+		   "lat":         -37.024312 (OPTIONAL),
+		   "lon":         53.297282 (OPTIONAL),
+		   "created_at":  [ISO8601 in UTC, OPTIONAL]
+		},
+		...
+	]
+}
+```
+
+## 4. File PIREP
 
 Any data is optional in this step. The data supplied will be updated in the main PIREP itself.
 
