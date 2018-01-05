@@ -30,20 +30,28 @@ POST /api/pireps/prefile
 
 ## 2. ACARS data updates
 
+ACARS position updates are provided as a list of objects. You can provide one, or many as a batch update
+
 ```http
 POST /api/pireps/{PIREP ID}/acars/position
 {
-   "lat":         -37.024312,
-   "lon":         53.297282,
-   "log":         [ANY STRING, OPTIONAL],
-   "heading":     [INTEGER, OPTIONAL],
-   "altitude":    [INTEGER, OPTIONAL],
-   "vs":          [INTEGER, OPTIONAL],
-   "gs":          [UNSIGNED INTEGER, OPTIONAL],
-   "transponder": [UNSIGNED INTEGER, OPTIONAL],
-   "autopilot":   [STRING, OPTIONAL],
-   "fuel_flow":   [FLOAT, OPTIONAL],
-   "sim_time":    [STRING, OPTIONAL]
+	"positions": [
+		{
+		   "lat":         -37.024312,
+		   "lon":         53.297282,
+		   "log":         [ANY STRING, OPTIONAL],
+		   "heading":     [INTEGER, OPTIONAL],
+		   "altitude":    [INTEGER, OPTIONAL],
+		   "vs":          [INTEGER, OPTIONAL],
+		   "gs":          [UNSIGNED INTEGER, OPTIONAL],
+		   "transponder": [UNSIGNED INTEGER, OPTIONAL],
+		   "autopilot":   [STRING, OPTIONAL],
+		   "fuel_flow":   [FLOAT, OPTIONAL],
+		   "sim_time":    [STRING, OPTIONAL],
+		   "created_at":  [ISO8601 in UTC]
+		},
+		...
+	]
 }
 ```
 
