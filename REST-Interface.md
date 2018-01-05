@@ -86,6 +86,8 @@ Where indicated, pagination is enabled/available. When calling those APIs, the d
 GET /api/user - Returns the user's information, including bids, etc
 ```
 
+***
+
 ## Airports
 
 ```http
@@ -100,11 +102,15 @@ Get all of the hubs, paginated list
 
 ```http
 GET /api/airports/{ICAO}
+```
 Get the details about an airport
 
 ```http
 GET /api/airports/{ICAO}/lookup
+```
 Get the details about an airport, but proxies the call to vaCentral
+
+***
 
 ## Fleet
 
@@ -119,6 +125,8 @@ GET /api/aircraft/{id}
 Return information about an aircraft, including the subfleet information
 
 Query string parameters: `?type=registration|tail_number|icao`. Default/blank is the DB ID
+
+***
 
 ## Flights
 
@@ -141,6 +149,8 @@ Query String Example:
   - `arricao` - Arrival airport code
   - `flight_number` - Can be a partial match
   - `route_code`
+
+***
 
 ## PIREPs
 
@@ -165,6 +175,8 @@ GET /api/pireps/{PIREP ID}/acars/positions
 Get the ACARS data in plain rows
 
 [See the ACARS documentation](https://github.com/nabeelio/phpvms/wiki/acars) for details about the PIREPs and ACARS API details
+
+***
 
 ## Users
 
