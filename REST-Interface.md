@@ -49,7 +49,7 @@ GET /api/airports/{ICAO} - Get the details about an airport
 ## Flights
 
 ```http
-GET /api/flight/{FLIGHT ID} - Return details about a given flight
+GET /api/flights/{FLIGHT ID} - Return details about a given flight
 ```
 
 ## PIREPs
