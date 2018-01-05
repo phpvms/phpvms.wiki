@@ -89,6 +89,7 @@ GET /api/user - Returns the user's information, including bids, etc
 ## Airports
 
 ```http
+GET /api/airports - Get all of the airports, paginated list
 GET /api/airports/{ICAO} - Get the details about an airport
 ```
 
