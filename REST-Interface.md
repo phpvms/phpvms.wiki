@@ -54,8 +54,7 @@ GET /api/flights/{FLIGHT ID} - Return details about a given flight
 
 ```http
 GET /api/flights/search - Do a search for a flight
-```
-```
+
 Query String Example:
 /api/flights/search?depicao=KJFK&arricao=KAUS
 
@@ -73,4 +72,11 @@ GET /api/pireps/{PIREP ID} - Retrieve the PIREP information
 GET /api/pireps/{PIREP ID}/route - Retrieve the route
 GET /api/pireps/{PIREP ID}/acars/geojson - Get the ACARS data in GeoJSON format
 GET /api/pireps/{PIREP ID}/acars/positions - Get the ACARS data in plain rows
+```
+
+## Users
+
+```http
+GET /api/users/{id} - Retrieve info about a user
+GET /api/users/{id}/bids - Get a user's bids
 ```
