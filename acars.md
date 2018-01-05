@@ -10,12 +10,16 @@ All ACARS API calls are done with the user's API key ([see the REST Interface pa
 1. `POST` ACARS data updates to `/api/pireps/{PIREP_ID}/acars`.
 1. When the PIREP is ready to be filed, POST to `/api/pireps/{PIREP_ID}/file`, passing in any of the PIREP information to be updated
 
+The route is displayed, with an example of the body JSON below it
+
 ## 1. Prefile step
 
 Example:
 
 ```http
 POST /api/pireps/prefile
+```
+```
 {
    "airline_id": "{THE AIRLINE ID FOR THE FLIGHT}",
    "aircraft_id": "{THE AIRCRAFT ID FOR THE FLIGHT}",
@@ -32,8 +36,10 @@ POST /api/pireps/prefile
 
 After a PIREP has been prefiled, you can also set the route for the PIREP. These route waypoints don't need to exist server-side, since the coordinates are also stores
 
-```
+```http
 POST /api/pireps/{PIREP ID}/route
+```
+```
 {
 	"route": [
 		{
@@ -51,7 +57,7 @@ POST /api/pireps/{PIREP ID}/route
 
 To erase the route, a DELETE call can be made. This can be used there's an update to the scheduled route or change
 
-```
+```http
 DELETE /api/pireps/{PIREP ID}/route
 ```
 
@@ -59,8 +65,10 @@ DELETE /api/pireps/{PIREP ID}/route
 
 ACARS position updates are provided as a list of objects. You can provide one, or many as a batch update
 
-```
+```http
 POST /api/pireps/{PIREP ID}/acars/position
+```
+```
 {
 	"positions": [
 		{
@@ -86,8 +94,10 @@ POST /api/pireps/{PIREP ID}/acars/position
 
 ACARS log updates are provided as a list of objects. You can provide one, or many as a batch update
 
-```
+```http
 POST /api/pireps/{PIREP ID}/acars/log
+```
+```
 {
 	"logs": [
 		{
@@ -105,17 +115,17 @@ POST /api/pireps/{PIREP ID}/acars/log
 
 Any data is optional in this step. The data supplied will be updated in the main PIREP itself.
 
-```
+```http
 POST /api/pireps/{PIREP ID}/file
-{
-
-}
+```
+```
+See the fields for prefile
 ```
 
 ## Cancelling a PIREP
 
 In case a PIREP needs to be cancelled, this route can be called. Note, it will no-longer accept any ACARS updates
 
-```
+```http
 POST /api/pireps/{PIREP ID}/cancel
 ```
