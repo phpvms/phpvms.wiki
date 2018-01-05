@@ -52,6 +52,20 @@ GET /api/airports/{ICAO} - Get the details about an airport
 GET /api/flights/{FLIGHT ID} - Return details about a given flight
 ```
 
+```http
+GET /api/flights/search - Do a search for a flight
+```
+```
+Query String Example:
+/api/flights/search?depicao=KJFK&arricao=KAUS
+
+airline_id - ID of the airline
+depicao - Departure airport code
+arricao - Arrival airport code
+flight_number - Can be a partial match
+route_code
+```
+
 ## PIREPs
 
 ```http
