@@ -56,5 +56,7 @@ GET /api/flight/{FLIGHT ID} - Return details about a given flight
 
 ```http
 GET /api/pireps/{PIREP ID} - Retrieve the PIREP information
-GET /api/pireps/{PIREP ID}/acars - Get the ACARS data in GeoJSON format
+GET /api/pireps/{PIREP ID}/route - Retrieve the route
+GET /api/pireps/{PIREP ID}/acars/geojson - Get the ACARS data in GeoJSON format
+GET /api/pireps/{PIREP ID}/acars/positions - Get the ACARS data in plain rows
 ```
