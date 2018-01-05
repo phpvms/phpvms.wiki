@@ -24,7 +24,7 @@ Routing follows the standard Laravel routing format, and is placed in the `modul
 
 ## Middleware
 
-### Frontend Auth
+### Web Auth
 
 Add one/both of these to your middleware:
 
