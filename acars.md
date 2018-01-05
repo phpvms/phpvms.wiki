@@ -28,11 +28,38 @@ POST /api/pireps/prefile
 }
 ```
 
-## 2. ACARS data updates
+## 2. Route step
+
+After a PIREP has been prefiled, you can also set the route for the PIREP. These route waypoints don't need to exist server-side, since the coordinates are also stores
+
+```
+POST /api/pireps/{PIREP ID}/route
+{
+	"route": [
+		{
+		   "name":        [FIX NAME],
+		   "order":       [INTEGER, 1 ... N],
+		   "nav_type":    [See Enums\NavAidType, Optional],
+		   "lat":         -37.024312,
+		   "lon":         53.297282,
+		   "created_at":  [ISO8601 in UTC]
+		},
+		...
+	]
+}
+```
+
+To erase the route, a DELETE call can be made. This can be used there's an update to the scheduled route or change
+
+```
+DELETE /api/pireps/{PIREP ID}/route
+```
+
+## 3. ACARS data updates
 
 ACARS position updates are provided as a list of objects. You can provide one, or many as a batch update
 
-```http
+```
 POST /api/pireps/{PIREP ID}/acars/position
 {
 	"positions": [
@@ -55,11 +82,11 @@ POST /api/pireps/{PIREP ID}/acars/position
 }
 ```
 
-## 3. ACARS log updates
+## 4. ACARS log updates
 
 ACARS log updates are provided as a list of objects. You can provide one, or many as a batch update
 
-```http
+```
 POST /api/pireps/{PIREP ID}/acars/log
 {
 	"logs": [
@@ -74,13 +101,21 @@ POST /api/pireps/{PIREP ID}/acars/log
 }
 ```
 
-## 4. File PIREP
+## 5. File PIREP
 
 Any data is optional in this step. The data supplied will be updated in the main PIREP itself.
 
-```http
+```
 POST /api/pireps/{PIREP ID}/file
 {
 
 }
+```
+
+## Cancelling a PIREP
+
+In case a PIREP needs to be cancelled, this route can be called. Note, it will no-longer accept any ACARS updates
+
+```
+POST /api/pireps/{PIREP ID}/cancel
 ```
