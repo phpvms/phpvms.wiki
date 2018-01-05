@@ -20,7 +20,7 @@ Airports can be added to the system, and optionally selected as hubs. When users
 
 ## Fares
 
-An unlimited number of fares can be added. These include examples of "First Class", "Economy", etc. You can add as many or as few as you want. Fares include:
+An unlimited number of fares can be added, and then fares are attached to subfleets, therefor, all of these fares are then applied to any aircraft in that subfleet. These include examples of "First Class", "Economy", etc. You can add as many or as few as you want. Fares include:
 
 * Capacity - how many seats this fare class holds
 * Price - the amount a ticket in this fare class costs
