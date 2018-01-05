@@ -18,6 +18,36 @@ To be able to publish to composer, add `joshbrw/laravel-module-installer` as a d
 
 See [joshbrw/laravel-module-installer](https://github.com/joshbrw/laravel-module-installer) for additional information.
 
+# Routing
+
+Routing follows the standard Laravel routing format, and is placed in the `modules/{MODULE}/Http/routes.php` file. For examples, see the `app/Routes` files to see how the Route groups work and how the middleware works.
+
+## Middleware
+
+### Frontend Auth
+
+Add one/both of these to your middleware:
+
+```php
+'middleware' => ['role:admin|user'],  # enable for all users
+'middleware' => ['role:admin'], # enable for admin only
+```
+
+### API Auth
+To enable API key authentication for REST-ful routes, add the `'api.auth'` middleware. The authenticated user is always available using:
+
+## Getting the User
+
+```php
+$user = Auth::user();
+```
+
+To check if a user is logged in, use:
+
+```php
+if(Auth::check())
+```
+
 # Data Access
 
 ## Database
