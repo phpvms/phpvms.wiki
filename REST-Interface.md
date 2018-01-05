@@ -34,9 +34,11 @@ echo $json_response;
 
 ## Errors
 
+Where possible, the standard HTTP error codes are followed and returned, with extra information in the body, if available.
+
 ### Unauthorized
 
-The standard HTTP 401 error code is returned if the API key is invalid, or the user is disallowed from API access. The `message` parameter will offer more error.
+`401` is returned if the API key is invalid, or the user is disallowed from API access. The `message` parameter will offer more error.
 
 ### Not Found
 
