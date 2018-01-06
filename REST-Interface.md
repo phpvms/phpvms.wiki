@@ -95,6 +95,20 @@ GET /api/user - Returns the user's information, including bids, etc
 
 ***
 
+## Airlines
+
+```http
+GET /api/airlines
+```
+Get all of the airlines
+
+```http
+GET /api/airlines/{ID}
+```
+Get information about a specific airline
+
+***
+
 ## Airports
 
 ```http
@@ -136,6 +150,13 @@ Query string parameters: `?type=registration|tail_number|icao`. Default/blank is
 ***
 
 ## Flights
+
+
+```http
+GET /api/flights
+```
+Return all of the flights, paginated
+
 
 ```http
 GET /api/flights/{FLIGHT ID}
