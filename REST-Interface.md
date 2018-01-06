@@ -32,6 +32,13 @@ curl_close($ch);
 
 echo $json_response;
 ```
+## Types
+
+Not all IDs are numeric integers. At the moment, the primary keys on these tables are strings. They are hashed IDs that are generated:
+
+* acars
+* flights
+* pireps
 
 ## Errors
 
