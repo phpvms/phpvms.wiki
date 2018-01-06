@@ -145,8 +145,8 @@ Query String Example:
 `/api/flights/search?depicao=KJFK&arricao=KAUS`
 
   - `airline_id` - ID of the airline
-  - `depicao` - Departure airport code
-  - `arricao` - Arrival airport code
+  - `dep_icao` - Departure airport code
+  - `arr_icao` - Arrival airport code
   - `flight_number` - Can be a partial match
   - `route_code`
 
