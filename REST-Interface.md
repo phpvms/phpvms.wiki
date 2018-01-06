@@ -217,3 +217,12 @@ Retrieve info about a user
 GET /api/users/{id}/bids
 ```
 Get a user's bids
+
+***
+
+## Settings
+
+```http
+GET /api/settings
+```
+Get all of the phpVMS configuration settings, including things like the units and individual configuration options. [See the list of settings here](https://github.com/nabeelio/phpvms/blob/master/app/Database/migrations/2017_06_07_014930_create_settings_table.php#L41)
