@@ -4,8 +4,8 @@ TBD
 
 If this setting is set to `true`, the fares assigned to a flight are merged with the fares assigned to a subfleet. To explain the behavior, let's have the following:
 
-- First Class, code A, with a price of 800
-- Economy Class, code Y, with a price of 200
+- First Class, with a price of 800
+- Economy Class, with a price of 200
 - 1 subfleet, with both fares assigned,  with the first class fare overridden to 1000.
 - 1 flight, with the subfleet assigned to it.
   - You assign the "Economy" class to the flight, with a price of 300
