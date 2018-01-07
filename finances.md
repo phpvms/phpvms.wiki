@@ -1,19 +1,13 @@
 TBD
 
-## Merging flight fares
+## Flight fares
 
-If this setting is set to `true`, the fares assigned to a flight are merged with the fares assigned to a subfleet. To explain the behavior, let's have the following:
+If a fare is added to a flight, it will take precedence over the fares assigned to the subfleet. When a PIREP is filed, 3 places are checked for the price for a certain fare class:
 
-- First Class, with a price of 800
-- Economy Class, with a price of 200
-- 1 subfleet, with both fares assigned,  with the first class fare overridden to 1000.
-- 1 flight, with the subfleet assigned to it.
-  - You assign the "Economy" class to the flight, with a price of 300
+1. The fare assigned to a flight
+2. The fare assigned to the subfleet of the aircraft that was used for the flight
+3. The fare itself
 
-If merging fares is set to `true, then you assign a fare to the flight, it will merge with the subfleet. So if a PIREP is filed with this flight:
+When a fare is assigned to a flight, the value it can be given is either a monetary amount, or a multiplier. (e.g, 100, or 100%). The multiplier is applied from the subfleet amount, or the fare amount, if one isn't specified on the subfleet. By default, if there is no value, it is assumed at 100% of the amount.
 
-- Merge checked (default):
-  - "First Class" is used, with the overridden price of 1000
-  - "Economy" is used, with the overridden price of 300
-- Merge unchecked:
-  - Only "Economy" is used, with the price of 300.
+If there are expected to be aircraft substitutions, you can add only the fares that may apply. For example, on a normal route, you may only have an Economy and First Class fare. But perhaps an aircraft with an additional fare, Premium Economy may be used. You can add Premium Economy to the flight, and set it to either a monetary amount, or to the multiplier, e.g, it might be set to 120%. When the PIREP is filed, for that flight, the seat prices for that flight, on that aircraft, will be set to 120% of the base premium economy price.
