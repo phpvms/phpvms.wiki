@@ -7,6 +7,8 @@ Some of the features that rely on cronjobs include:
 - Mass Emailing
 - Backups
 
+### Setup
+
 You need the path to the `artisan` file that's in the root of the phpVMS install. Then, add a cronjob, that runs once a minute, for example:
 
 ```cron
