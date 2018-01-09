@@ -1,3 +1,5 @@
+If you're looking to create a full add-on, that has it's own URL, this is the page you want. If you want to create a component that someone can include into their own views/templates, you want a widget. 
+
 At their core, the module system uses [laravel-modules](https://nwidart.com/laravel-modules/v2/introduction). The stubs are modified so the generation create the structure that is compatible with the phpVMS codebase.
 
 # Basic Scaffold Generation
