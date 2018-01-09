@@ -2,10 +2,11 @@
 
 * [follow PSR1/PSR2 style guidelines](http://www.php-fig.org/psr/psr-2/)
 
-## code layout and generation
+## code layout
 
-* all data access is done through a `Repository` pattern/layer, in `App\Repositories`
-* all business logic/rules that touch multiple Repositories and/or Models go into `Service` classes - `App\Services`
+- I've tried to stick to the Laravel best-practices, unless absolutely unavoidable
+- Data access is done through a `Repository` pattern/layer, in `App\Repositories`
+- Business logic/rules that touch multiple Repositories and/or Models go into `Service` classes - `App\Services`
 
 # Installing from scratch
 
