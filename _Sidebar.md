@@ -3,3 +3,4 @@
 
 2. [Installation and Updating](Installation-and-Updating)
 * [a. Server Configuration](Server-Config)
+* [b. Importing from phpVMS Classic](Importing-From-phpVMS-Classic)
