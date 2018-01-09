@@ -4,4 +4,10 @@ Widgets are powered by the `laravel-widgets` library, which can be found [here](
 
 # Creating a widget
 
+## Controller
+
 https://github.com/arrilot/laravel-widgets
+
+## Views
+
+## Packaging
