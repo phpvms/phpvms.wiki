@@ -1,9 +1,19 @@
-1. [Concepts](concepts)
-* [a. Finances](finances)
+1. [Concepts](Concepts)
+* [Finances](Finances)
 
 2. [Installation and Updating](Installation-and-Updating)
-* [a. Server Configuration](Server-Config)
-* [b. Importing from phpVMS Classic](Importing-From-phpVMS-Classic)
+* [Server Configuration](Server-Config)
+* [Importing from phpVMS Classic](Importing-From-phpVMS-Classic)
 
 3. [Configuration](Configuration)
-* [a. Email](Configuration#Email)
+* [Email](Configuration#email)
+* [Navdata](Importing-Navdata)
+
+4. Customization
+* [Visual/CSS/Skins](Visual-Customization)
+
+5. [Development](Developing)
+* [API Docs](API-Docs)
+* [Addons](Addons)
+  * [Widgets](Widgets)
+* [ACARS](ACARS)
