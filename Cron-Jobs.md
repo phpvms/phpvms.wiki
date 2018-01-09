@@ -20,3 +20,9 @@ You need the path to the `artisan` file that's in the root of the phpVMS install
 
 - [Adding a cronjob in cPanel](https://help.fasthosts.co.uk/app/answers/detail/a_id/2198/~/setting-up-cron-jobs-in-cpanel)
 - [Adding a cronjob on Linux](https://www.cyberciti.biz/faq/how-do-i-add-jobs-to-cron-under-linux-or-unix-oses/)
+
+# Queue
+
+If you're running your own server, you should also run a queue worker, which will further offload tasks from your requests. Emails and other background tasks utilize queues. 
+
+`TBD`
