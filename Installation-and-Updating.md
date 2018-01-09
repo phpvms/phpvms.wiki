@@ -52,4 +52,11 @@ correctly, you'll be able to see the installer.
 
 Follow the instructions to complete the install.
 
+## Post-Installation Tasks
+
+View the Configuration topics in the Wiki to see what needs to be setup. At a minimum, you need to configure:
+
+- [Cron Jobs](Cron-Jobs)
+- [Email](Email)
+
 # Updating
