@@ -32,7 +32,7 @@ In order to facilitate not needing multiple fares of the same type, but with dif
 
 In phpVMS 7, fleets are now organized into units of subfleets. Subfleet examples may include `744-GE`, where you can handle any number of Boeing 747's with GE engines. This mimics real-world operations.
 
-* Subfleets have a name, type and a fuel type. The name and type are arbitrary, and just convention to your VA. [Here's an example for Continental Airlines](http://www.aerotransport.org/php/go.php?query=subfleets&qstring=&where=r.parent%3D70913&orderby=truncate%28r.type%2C-3%29+desc%2Cr.registration&info=Continental+Airlines)
+* Subfleets have a name, type and a fuel type. The name and type are arbitrary, and just convention to your VA. [Here's an example for Continental Airlines](http://www.aerotransport.org/php/go.php?query=operator&luck=1&where=70913)
 * Any number of aircraft can be assigned
 * Any number of fares can be assigned, and the properties overridden.
 * Any number of subfleets can be assigned to a flight
