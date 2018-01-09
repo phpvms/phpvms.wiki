@@ -1,3 +1,3 @@
 1. [Concepts](concepts)
-- [a. Finances](finances)
-1. [Installation and Updating](Installation-and-Updating)
+* a. [Finances](finances)
+2. [Installation and Updating](Installation-and-Updating)
