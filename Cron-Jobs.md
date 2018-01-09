@@ -14,7 +14,7 @@ You need the path to the `artisan` file that's in the root of the phpVMS install
 ```cron
 * * * * * php /path/to/phpvms/artisan schedule:run >> /dev/null 2>&1
 ```
-**Note** If your host has multiple PHP versions, make sure to use the path to the PHP 7.x version in the cronjob.
+**Note:** If your host has multiple PHP versions, make sure to use the path to the PHP 7.x version in the cronjob.
 
 ## Guides on setting up a cron job
 
