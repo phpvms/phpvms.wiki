@@ -1,4 +1,11 @@
-In order for some phpVMS features to work, including running the finances, cleaning old schedules, and other tasks, a cronjob needs to be setup.
+In order for some phpVMS features to work, a cronjob is required to be setup.
+
+Some of the features that rely on cronjobs include:
+
+- Finances
+- vaCentral features
+- Mass Emailing
+- Backups
 
 ## Script to call in cron:
 
