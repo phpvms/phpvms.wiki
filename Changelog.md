@@ -17,6 +17,6 @@ This is a ongoing document
 
 ***
 
-## Alpha 1 (2018-02-04, v7.0.0-180204-6ab2e4)
+## Alpha 1 (2018-02-04, v7.0.0-alpha1)
 
 - Initial Release
