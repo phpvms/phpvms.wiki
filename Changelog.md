@@ -1,6 +1,6 @@
 This is a ongoing document
 
-# Alpha 2
+## Alpha 2
 
 !! Please do a full reinstall, with recreating the database
 
@@ -15,9 +15,8 @@ This is a ongoing document
 - PIREP fields being set when filing manually is working
 - Field for the rank's image changed to string input
 
-
 ***
 
-# Alpha 1
+## Alpha 1
 
 - Initial Release
