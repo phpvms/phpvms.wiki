@@ -6,7 +6,7 @@ git merge -s ours <version>
 git checkout <version>
 git merge dev
 
-github_changelog_generator -u nabeelio -p phpvms --future-release "<version>"
+github_changelog_generator -u nabeelio -p phpvms --no-author --future-release "<version>"
 git commit -am "Update CHANGELOG"
 git push
 ```
