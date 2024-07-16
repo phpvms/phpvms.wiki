@@ -1,3 +1,9 @@
+### git versioning
+
+https://github.com/dotnet/Nerdbank.GitVersioning/blob/main/doc/nbgv-cli.md#preparing-a-release
+
+### older
+
 ```sh
 git checkout master
 git checkout -b <version>
