@@ -1,1 +1,1 @@
-# Developer 8.0 Upgrade Guide
+There are some changes in 8.0 for developers
